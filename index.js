@@ -24,7 +24,7 @@ app.listen(3000, () => {
 
 // database connection
 mongoose
-  .connect("mongodb://127.0.0.1:27017/Node-API")
+  .connect("mongodb://.../Node-API")
   .then(() => {
     console.log("Connected to database!");
   })
